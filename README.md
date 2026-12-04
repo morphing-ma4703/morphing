@@ -2,7 +2,7 @@
 
 Proyecto de MA4703-1 Control Óptimo (Universidad de Chile, 2026).
 
-🌐 **Página del proyecto:** https://USUARIO.github.io/NOMBRE-REPO/
+🌐 **Página del proyecto:** https://morphing-ma4703.github.io/morphing/
 
 ![](assets/morphing_principal.gif)
 
